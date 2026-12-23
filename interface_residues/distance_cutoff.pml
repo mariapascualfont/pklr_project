@@ -1,9 +1,11 @@
+# PYMOL SCRIPT TO VISUALIZE CONTACT RESIDUES AT INCREASING DISTANCES 
+
 color red, chain A
 color blue, chain B
 color green, chain C
 color yellow, chain D
 
-# DISTANCE BETWEEN A AND B
+# BASE CASE : DISTANCE BETWEEN CHAIN A AND CHAIN B
 
 #Checking the number of residues 
 
@@ -17,8 +19,8 @@ for d in [3, 4, 5, 6, 7, 8, 9, 10]:
 
 # Coloring the residues at an increasing distance
 
-select contacts_AB, (chain A within 7 of chain B)
-select contacts_BA, (chain B within 7 of chain A)
+select contacts_AB, (chain A within 4 of chain B)
+select contacts_BA, (chain B within 4 of chain A)
 
 select interface_AB, byres (contacts_AB or contacts_BA)
 show sticks, interface_AB
