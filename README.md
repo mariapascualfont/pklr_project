@@ -13,11 +13,14 @@ The contents of this repository are organized in folders.
 	- show_interfaces.pml: to observe the selected residues in PyMOL
 	- visualize_interface.py: to generate plots to observe the distribution of selected residues
 	- interface_visualizations: contains the results of the previous script
+
+  
 - energy_model
 	- provided_files: contains the files in the original Github repository that were used for the setup
 	- 2vgb_params.pdbqt: the resulting coordinates file from GROMACS
 	- 2vgb_params.vdwprm: the resulting VdW parameters file from GROMACS
-
+	- interface_energy.py: to calculate the energies for the interface residues and the entire subunits
+	- energy_results: contains the results from the previous script
 
 
 
