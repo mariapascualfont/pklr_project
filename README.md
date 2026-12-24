@@ -21,6 +21,8 @@ The contents of this repository are organized in folders.
 	- 2vgb_params.vdwprm: the resulting VdW parameters file from GROMACS
 	- interface_energy.py: to calculate the energies for the interface residues and the entire subunits
 	- energy_results: contains the results from the previous script
+	- visualize_energies.py: to generate plots to visualize the results of energy calculations
+	- energy_results_figures: contains the figure results from the previous script 
 
 
 
