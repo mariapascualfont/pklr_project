@@ -14,6 +14,7 @@ The contents of this repository are organized in folders.
 	- visualize_interface.py: to generate plots to observe the distribution of selected residues
 	- interface_visualizations: contains the results of the previous script
 - energy_model
+	- provided_files: contains the files in the original Github repository that were used for the setup
 	- 2vgb_params.pdbqt: the resulting coordinates file from GROMACS
 	- 2vgb_params.vdwprm: the resulting VdW parameters file from GROMACS
 
