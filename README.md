@@ -1,1 +1,18 @@
 # pklr_project
+
+This repository contains the scripts used and files generated for the Energy Analysis Project of Biophysics Course 2026-27. The members of the grouop are Marc Bachs Sanchez, Yijie Shao Feng and Maria Pascual Font. 
+
+The contents of this repository are organized in folders. 
+
+- interface_residues:
+-   distance_cutoff.pml: to observe different distance cutoffs in PyMOL for a qualitative assessment
+-   identify_interface.py: to select the residues at the chosen cutoff
+-   interface_results:
+-     interface_residues_by_chain: the results, separated by chain
+-     interface_residues_by_pair: the results, separated by chain pair
+-   show_interaces.pml: to observe the selected residues in PyMOL
+-   visualize_interface.py: to generate plots to observe the distribution of selected residues
+-   interface_visualizations: contains the results of the previous script
+- energy_model
+-   2vgb_params.pdbqt: the resulting coordinates file from GROMACS
+-   2vgb_params.vdwprm: the resulting VdW parameters file from GROMACS
