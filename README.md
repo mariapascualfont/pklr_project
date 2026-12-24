@@ -1,4 +1,4 @@
-# pklr_project
+# PYRUVATE KINASE (PKLR) PROJECT
 
 This repository contains the scripts used and files generated for the Energy Analysis Project of Biophysics Course 2026-27. The members of the grouop are Marc Bachs Sanchez, Yijie Shao Feng and Maria Pascual Font. 
 
