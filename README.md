@@ -23,6 +23,10 @@ The contents of this repository are organized in folders.
 	- energy_results: contains the results from the previous script
 	- visualize_energies.py: to generate plots to visualize the results of energy calculations
 	- energy_results_figures: contains the figure results from the previous script 
+	- ala_scan.py: to perform the Ala-scanning (atom-removal approach) of the interface residues and calculate the ΔΔG of each mutation
+	- ala_scan_results: contains the results from the previous script (ala_scan_all.csv, one csv per chain pair and hotspots.csv)
+	- visualize_ala_scan.py: to generate plots to visualize the results of the Ala-scanning
+	- ala_scan_figures: contains the figure results from the previous script
 
 
 
