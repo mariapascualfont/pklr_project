@@ -1,0 +1,4 @@
+pair,chain,resi,resn,atom,partner_chain,partner_resi,partner_resn,partner_atom,distance
+A-B,A,442,ARG,NH2,B,442,ARG,NH2,2.38
+A-B,A,442,ARG,CZ,B,442,ARG,NH2,3.11
+A-B,B,442,ARG,CZ,A,442,ARG,NH2,3.08

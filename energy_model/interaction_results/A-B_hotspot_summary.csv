@@ -1,0 +1,5 @@
+pair,chain,resnum,resname,ddG_vdw,ddG_elec,ddG_solv,ddG_total,n_salt,n_hbond,n_hydrophobic_atom_contacts,salt_bridges,hbonds,hydrophobic_partners
+A-B,A,465,LYS,6.95,5.02,-4.79,7.18,0,2,0,,PRO446(B) NZ-O 2.6A; SER448(B) O-N 3.1A,
+A-B,B,465,LYS,7.56,4.60,-5.07,7.09,0,2,0,,PRO446(A) NZ-O 2.7A; SER448(A) O-N 2.7A,
+A-B,B,454,VAL,4.95,0.05,0.70,5.69,0,0,3,,,"ALA462(A), VAL570(A)"
+A-B,A,454,VAL,4.83,0.07,0.69,5.58,0,0,4,,,"ALA462(B), ILE553(B), VAL570(B)"

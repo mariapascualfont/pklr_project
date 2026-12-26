@@ -27,6 +27,8 @@ The contents of this repository are organized in folders.
 	- ala_scan_results: contains the results from the previous script (ala_scan_all.csv, one csv per chain pair and hotspots.csv)
 	- visualize_ala_scan.py: to generate plots to visualize the results of the Ala-scanning
 	- ala_scan_figures: contains the figure results from the previous script
+	- specific_interactions.py: to classify the interactions (salt bridges, H-bonds, hydrophobic contacts) of the Ala-scanning hotspots and to generate the PyMOL scripts
+	- interaction_results: contains the results from the previous script (interaction tables in csv, 2vgb_pymol.pdb and one show_hotspots_<pair>.pml per chain pair)
 
 
 
@@ -37,3 +39,4 @@ File suffixes:
 - .csv : comma-separated-values
 - .pdbqt : PDB with partial charges and AutoDock
 - .vdwprm : Van der Waals parameters
+- .pdb : Protein Data Bank format (coordinates)

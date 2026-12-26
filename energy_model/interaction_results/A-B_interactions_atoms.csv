@@ -1,0 +1,12 @@
+pair,type,hot_chain,hot_resi,hot_resn,hot_atom,partner_chain,partner_resi,partner_resn,partner_atom,distance
+A-B,hydrophobic,A,454,VAL,CB,B,570,VAL,CG2,4.04
+A-B,hydrophobic,A,454,VAL,CG1,B,553,ILE,CD,4.33
+A-B,hydrophobic,A,454,VAL,CG1,B,570,VAL,CG2,3.82
+A-B,hydrophobic,A,454,VAL,CG1,B,462,ALA,CB,3.78
+A-B,H-bond,A,465,LYS,NZ,B,446,PRO,O,2.62
+A-B,H-bond,A,465,LYS,O,B,448,SER,N,3.14
+A-B,hydrophobic,B,454,VAL,CB,A,570,VAL,CG2,4.43
+A-B,hydrophobic,B,454,VAL,CG1,A,570,VAL,CG2,4.07
+A-B,hydrophobic,B,454,VAL,CG1,A,462,ALA,CB,3.86
+A-B,H-bond,B,465,LYS,NZ,A,446,PRO,O,2.72
+A-B,H-bond,B,465,LYS,O,A,448,SER,N,2.67
