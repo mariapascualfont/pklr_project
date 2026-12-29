@@ -1,0 +1,3 @@
+pair,chain,resi,resn,atom,partner_chain,partner_resi,partner_resn,partner_atom,distance
+A-C,A,347,GLU,CG,C,423,ALA,CB,2.96
+A-C,A,347,GLU,O,C,427,GLU,CG,3.5

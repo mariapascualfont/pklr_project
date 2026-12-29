@@ -1,0 +1,11 @@
+__pycache__/
+foldx/foldx_1_20270131.exe
+foldx/yasaraPlugin.zip
+
+__pycache__/
+*.pyc
+*.log
+foldx/foldx_*.exe
+foldx/rotabase.txt
+foldx/yasaraPlugin.zip
+variants/mutants_work/
