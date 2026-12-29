@@ -31,6 +31,15 @@ The contents of this repository are organized in folders.
 	- interaction_results: contains the results from the previous script (interaction tables in csv, 2vgb_pymol.pdb and one show_hotspots_<pair>.pml per chain pair)
 
 
+- variants:
+  - neutral_variants.py: script to filter or process neutral variants
+  - run_variants.py: script to run variant energyanalysis workflows
+  - select_variants.py: script to select variants of interest
+  - split_chains.py: script to split protein chains for downstream analysis
+  - mutants_work<MUTANT>/energy_results/summary.csv: selectively tracked per-mutant energy summaries
+- foldx:
+  - molecules: FoldX molecule definition files (6HA.json, 6HC.json, 6HG.json, 6HT.json, AMe.json, CMe.json, DU.json, GMe.json, RA.json, RC.json, RG.json, RU.json, TTP.json, U.json, and UMe.json)
+
 
 File suffixes:
 
@@ -40,3 +49,5 @@ File suffixes:
 - .pdbqt : PDB with partial charges and AutoDock
 - .vdwprm : Van der Waals parameters
 - .pdb : Protein Data Bank format (coordinates)
+- .png: Portable Network Graphics image (figuresplots)
+- .json: JavaScript Object Notation (moleculeconfiguration data)
